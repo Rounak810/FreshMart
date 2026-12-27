@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Google Pay",
+    "type": "UPI",
+    "logo": "assets/images/gpay.svg",
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "name": "PhonePe",
+    "type": "UPI",
+    "logo": "assets/images/phonepe.svg",
+    "isActive": true
+  }
+]

@@ -1,0 +1,53 @@
+
+[
+  {
+    "id": 1,
+    "name": "Fresh Tomato",
+    "category": "Vegetables",
+    "price": 40,
+    "unit": "1 kg",
+    "image": "assets/images/tomato.svg",
+    "description": "Fresh and juicy farm tomatoes",
+    "isPopular": true
+  },
+  {
+    "id": 2,
+    "name": "Fresh Potato",
+    "category": "Vegetables",
+    "price": 30,
+    "unit": "1 kg",
+    "image": "assets/images/potato.svg",
+    "description": "Fresh quality potatoes",
+    "isPopular": true
+  },
+  {
+    "id": 3,
+    "name": "Red Onion",
+    "category": "Vegetables",
+    "price": 35,
+    "unit": "1 kg",
+    "image": "assets/images/onions.svg",
+    "description": "Fresh red onions",
+    "isPopular": false
+  },
+  {
+    "id": 4,
+    "name": "Fresh Carrot",
+    "category": "Vegetables",
+    "price": 50,
+    "unit": "1 kg",
+    "image": "assets/images/carrot.svg",
+    "description": "Crunchy and sweet carrots",
+    "isPopular": true
+  },
+  {
+    "id": 5,
+    "name": "Green Cabbage",
+    "category": "Vegetables",
+    "price": 25,
+    "unit": "1 piece",
+    "image": "assets/images/cabbage.svg",
+    "description": "Fresh green cabbage",
+    "isPopular": false
+  }
+]
